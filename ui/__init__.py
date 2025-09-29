@@ -1,0 +1,1 @@
+# UI module for rental-purchase decision system
